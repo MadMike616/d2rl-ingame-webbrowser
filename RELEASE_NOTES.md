@@ -1,5 +1,5 @@
-## Changes
+# Webbrowser In-Game Plugin 1.2.37
 
-- Successful first-run file setup now records a completion token in the plugin TOML and is skipped on later launches.
-- Existing installations and user settings are preserved; unsuccessful setup can be retried.
-- The browser panel layout is created once and preserved. A missing layout after completion is reported instead of silently recreated.
+- Update the in-game browser to Plugin ABI 5 while retaining the existing CEF runtime, local-page settings and panel controls.
+
+Windows x64; D2RLoader 1.4.1-beta, Plugin ABI 5. Preserve existing configuration and user data when updating.

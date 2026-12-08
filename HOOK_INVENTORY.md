@@ -6,11 +6,11 @@
 |---|---|
 | Plugin name | Webbrowser In-Game Plugin |
 | Plugin ID | d2rl-ingame-webbrowser |
-| Release version | 1.2.36 |
-| Inventory updated | 2026-11-27 |
-| Source revision | v1.2.36 release source |
+| Release version | 1.2.37 |
+| Inventory updated | 2026-12-08 |
+| Source revision | Release runtime/config SHA-256 a677e7763fe1d9ee3c3bf4ad04b6f2cef8d511cd2b99ccb0c2dbb7259aa37cce |
 | D2R build(s) audited | Not validated |
-| D2RLoader SDK / Plugin ABI | PluginSDK 0.4.0 / Plugin ABI 4 |
+| D2RLoader SDK / Plugin ABI | SDK 0.5.0, ABI 5 |
 | Audit status | Complete |
 
 ## Scope and method
@@ -34,3 +34,8 @@ Inspected `src/plugin.cpp`, `src/cef_client.cpp`, `src/plugin.rc`, and `CMakeLis
 No native executable hook, patch, vtable replacement, or shared native-slot replacement was found. The hook site is unchanged from v0.2.35. Source audit is complete; in-game validation of v0.2.36 was not performed.
 
 Release 1.2.36 source review: TOML installation completion and configuration mirroring add no native hook, patch, vtable, or OS input-hook targets. Hook-site changes since the previous release: none. Startup completion was checked in the testing environment; the existing native validation limits above still apply.
+
+ABI 5 migration (2026-12-06): source-owned hook sites and expected-byte witnesses are retained from this plugin's own baseline. Rebuilt for D2RLoader 1.4.0-beta. Existing audit limitations remain; in-game verification is pending.
+
+
+Release preparation 2026-12-08: verified against the authoritative repaired source. Native profiles, assembly adapters, interception addresses and expected byte contracts are unchanged. Only the normal-probability Release build is distributed.

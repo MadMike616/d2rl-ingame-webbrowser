@@ -1,5 +1,7 @@
 # Webbrowser In-Game Plugin
 
+Current release: **1.2.37**. Windows x64; **D2RLoader 1.4.1-beta / Plugin ABI 5**. Built with PluginSDK 0.5.0, pinned to `8d6bf3633554800f0f870d9ae84fc1935ce223a3`. Existing native byte/layout validation remains enabled.
+
 A D2RLoader plugin that displays a local HTML page in an in-game CEF panel. Mod creators can use it to show a guide, database, or other local web content inside their mod.
 
 The panel uses a native D2R frame and close button. Players can close it with **Esc** or the close button. An open-in-browser control launches the configured page in the computer's default browser and closes the in-game panel.
@@ -8,8 +10,8 @@ The package includes `example.html` as sample content. It is optional: use it as
 
 ## Requirements
 
-- D2RLoader with Plugin ABI 4 and the panel, resource, and shared-event services.
-- PluginSDK 0.4.0 headers (vendored in this repository).
+- D2RLoader with Plugin ABI 5 and the panel, resource, and shared-event services.
+- PluginSDK 0.5.0 headers (vendored in this repository).
 - The matching CEF 152.0.14 Windows x64 minimal SDK to build, and its complete runtime in the release package.
 - A local HTML page to display.
 
@@ -63,7 +65,7 @@ html_file = 'C:\ModContent\mod-guide.html'
 
 ## Build
 
-The build requires CMake 3.29 or newer, a Visual Studio x64 Developer Command Prompt, and the vendored D2RLoader PluginSDK 0.4.0 headers with Plugin ABI 4.
+The build requires CMake 3.29 or newer, a Visual Studio x64 Developer Command Prompt, and the vendored D2RLoader PluginSDK 0.5.0 headers with Plugin ABI 5.
 
 Download and extract the matching CEF 152.0.14 Windows x64 minimal package from the [CEF builds page](https://cef-builds.spotifycdn.com/index.html). The extracted directory must contain `CMakeLists.txt`, `include`, `Release`, and `Resources`. From the plugin source folder, build outside that folder:
 
@@ -92,3 +94,8 @@ After successful first-run setup, the plugin records a completion token in its T
 The completion token covers creation of `BrowserPanelhd.json` beside the DLL. If that layout is removed after setup, restore it or reset the token to recreate it.
 
 To rerun setup intentionally, close the game and set `complete = false` in the relevant token section (`[installation]` by default).
+
+
+If you redistribute this plugin or a modified version, credit to **MadMike** in your README or release description is appreciated. This credit is optional under the MIT License and is not an additional license condition. MIT's copyright and license notice requirements still apply.
+
+ABI 5 configuration: embedded defaults include `[iht] exclude = false`; existing exclusion choices and settings are retained. A previously absent loader TOML can be created from these defaults on first load.

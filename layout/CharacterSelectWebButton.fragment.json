@@ -1,0 +1,16 @@
+{
+  "type": "ButtonWidget",
+  "name": "GrailerWebButton",
+  "fields": {
+    "rect": { "x": -1750, "y": 850, "width": 300, "height": 100 },
+    "filename": "FrontEnd\\HD\\Final\\FrontEnd_ButtonMed",
+    "textString": "WEB",
+    "onClickMessage": "PanelManager:TogglePanel:d2rl-ingame-webbrowser/BrowserPanel",
+    "tooltipString": "Open GrailerRL Mod Database",
+    "textColor": "$LightButtonTextColor",
+    "text/style": "$StyleFEButtonText",
+    "pointSize": "$MediumLargeFontSize",
+    "hoveredFrame": 3,
+    "disabledFrame": 2
+  }
+}

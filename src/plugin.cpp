@@ -95,7 +95,7 @@ constexpr D2RL::PluginInfo Info{
     .abiVersion = D2RL_PLUGIN_ABI_VERSION,
     .id = PluginId,
     .name = "Webbrowser In-Game Plugin",
-    .version = "1.2.36",
+    .version = "1.2.37",
     .author = "MadMike",
     .description = "Opens a configured local HTML page in-game or in the default browser.",
     .flags = D2RL::PluginFlags::Client,
@@ -1470,7 +1470,7 @@ D2RL_PLUGIN_EXPORT auto D2RLoaderLoadPlugin(
     }
 
     context->LogInfo(
-        "Webbrowser In-Game Plugin 1.2.36 loaded; the browser panel is ready.");
+        "Webbrowser In-Game Plugin 1.2.37 loaded; the browser panel is ready.");
     return true;
 }
 

@@ -3,3 +3,6 @@
 # Absolute Windows paths can use TOML literal strings to keep normal backslashes:
 # html_file = 'C:\ModContent\page.html'
 html_file = "example.html"
+
+[iht]
+exclude = false

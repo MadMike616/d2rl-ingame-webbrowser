@@ -28,7 +28,7 @@ add_library(d2rl_ingame_webbrowser SHARED
     src/plugin.rc
 )
 target_include_directories(d2rl_ingame_webbrowser PRIVATE
-    "${CMAKE_CURRENT_SOURCE_DIR}/third_party/PluginSDK-0.4.0/include"
+    "${CMAKE_CURRENT_SOURCE_DIR}/third_party/PluginSDK-0.5.0/include"
     "${CMAKE_CURRENT_BINARY_DIR}/generated"
 )
 target_compile_features(d2rl_ingame_webbrowser PRIVATE cxx_std_20)
